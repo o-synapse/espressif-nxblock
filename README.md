@@ -84,7 +84,7 @@ The build defaults to **4 MB** of flash, which also works on 8 MB and 16 MB boar
 Find your board's serial port:
 - **macOS:** `ls /dev/cu.usbmodem* /dev/cu.usbserial*`
 - **Linux:** `ls /dev/ttyACM* /dev/ttyUSB*`
-- **Windows:** check Device Manager  Ports (e.g. `COM3`)
+- **Windows:** check Device Manager → Ports (e.g. `COM3`)
 
 Then build and flash it, replacing `PORT` with your port:
 ```bash
