@@ -1,18 +1,34 @@
 # espressif-nxblock
+
 espressif-nxblock is a tool that you can flash on your ESP32, it connects to your existing Wi-Fi connection, blocks all Nintendo-related domains & ip addresses, before broadcasting a Wi-Fi connection that is safe for your Switch/Switch2 to connect to.
 
-**This is useful** when you want to prevent your Switch from updating, getting banned on a modded switch, or just cutting off communications with Nintendo as a whole. My initial reason for making this is because I **do not trust** 90dns and would rather selfhost a solution that is sure to work.
+---
 
-There are multiple safety measures in place that ensure you remain disconnected from Nintendo's servers, this firmware performs a check-in every 1000ms (via guard.c) to see if it has access to Nintendo's servers. If a connection is established, it triggers a kill-switch and disconnects internet connectivity. Other things that could also trigger the internet cut include:
+## Why?
 
-- Blocklist: whether the blocklist tables are present and intact.
-- Filter self-test: if fake Nintendo packets are being dropped for the connectivity check
-- DNS sinkhole: Nintendo hostnames that resolve to the sinkhole.
-- DNS interception: DNS sent to an outside server is still caught and redirected.
-- DHCP: it still gives out the ESP as the only DNS server.
-- DNS server heartbeat: the ESP's DNS server has responded within the last 3 seconds.
-- Routing state: routing must not be on while internet is supposed to be cut.
+**This is useful** when you want to prevent your Switch from updating, getting banned on a modded switch, or just cutting off communications with Nintendo as a whole.
 
+My initial reason for making this is because I **do not** trust 90dns and would rather selfhost a solution that is sure to work. By hosting it yourself, you also remove the ability for 90dns to see your search queries and the websites you access while using their DNS.
+
+This is especially useful for the **Switch 2** and its current goldilocks firmware situation.
+
+---
+
+## Safety measures
+
+There are multiple safety measures in place that ensure you remain disconnected from Nintendo's servers, this firmware performs a check-in every **1000ms** (via `guard.c`) to see if it has access to Nintendo's servers. If a connection is established, it triggers a **kill-switch** and disconnects internet connectivity.
+
+Other things that could also trigger the internet cut include:
+
+| Check | Description |
+|---|---|
+| **Blocklist** | whether the blocklist tables are present and intact. |
+| **Filter self-test** | if fake Nintendo packets are being dropped for the connectivity check |
+| **DNS sinkhole** | Nintendo hostnames that resolve to the sinkhole. |
+| **DNS interception** | DNS sent to an outside server is still caught and redirected. |
+| **DHCP** | it still gives out the ESP as the only DNS server. |
+| **DNS server heartbeat** | the ESP's DNS server has responded within the last 3 seconds. |
+| **Routing state** | routing must not be on while internet is supposed to be cut. |
 
 ## Building & flashing
 
