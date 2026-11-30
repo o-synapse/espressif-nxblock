@@ -49,8 +49,8 @@ Install [ESP-IDF **v5.3.x**](https://docs.espressif.com/projects/esp-idf/en/v5.3
 ### 2. Get the code and choose your chip
 
 ```bash
-git clone https://github.com/<your-user>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/o-synapse/espressif-nxblock.git
+cd espressif-nxblock
 . $HOME/esp/esp-idf/export.sh        # Windows: use the "ESP-IDF CMD" shortcut instead
 idf.py set-target esp32c3            # replace with your chip from the table above
 ```
