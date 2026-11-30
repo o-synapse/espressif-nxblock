@@ -14,6 +14,12 @@ This is especially useful for the **Switch 2** and its current goldilocks firmwa
 
 ---
 
+<img width="914" height="412" alt="image" src="https://github.com/user-attachments/assets/1e22426c-ad2f-42e6-a8c3-8790ea4df523" />
+
+
+(quick snippy of the status section on the admin page)
+
+
 ## Safety measures
 
 There are multiple safety measures in place that ensure you remain disconnected from Nintendo's servers, this firmware performs a check-in every **1000ms** (via `guard.c`) to see if it has access to Nintendo's servers. If a connection is established, it triggers a **kill-switch** and disconnects internet connectivity.
