@@ -8,7 +8,7 @@ espressif-nxblock is a tool that you can flash on your ESP32, it connects to you
 
 **This is useful** when you want to prevent your Switch from updating, getting banned on a modded switch, or just cutting off communications with Nintendo as a whole.
 
-My initial reason for making this is because I **do not** trust 90dns and would rather selfhost a solution that is sure to work. By hosting it yourself, you also remove the ability for 90dns to see your search queries and the websites you access while using their DNS.
+My initial reason for making this is because I **do not** trust 90dns and alternatives like mac2jb etawan doesn't allow for an active internet connection. By hosting it yourself, you also remove the ability for 90dns to see your search queries and the websites you access while using their DNS.
 
 This is especially useful for the **Switch 2** and its current goldilocks firmware situation.
 
